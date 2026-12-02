@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wku-academic.vercel.app/sitemap.xml
